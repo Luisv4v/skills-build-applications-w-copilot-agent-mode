@@ -1,0 +1,39 @@
+.app-shell {
+  min-height: 100vh;
+  padding: 1.5rem;
+  background-color: #f4f7fb;
+}
+
+body {
+  background-color: #f4f7fb;
+}
+
+.navbar .nav-link {
+  transition: color 0.2s ease;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: #ffffff !important;
+}
+
+.card {
+  border-radius: 1rem;
+}
+
+.card-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.table {
+  margin-bottom: 0;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.text-muted small {
+  font-size: 0.9rem;
+}
